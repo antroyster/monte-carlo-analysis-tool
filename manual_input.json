@@ -1,0 +1,76 @@
+{
+  "scenarios": [
+    {
+      "name": "Proposed gasket + nominal pumps",
+      "gasket": {
+        "name": "Proposed",
+        "mean_um": 258,
+        "standard_deviation_um": 3,
+        "sample_size": 16
+      },
+      "pump": {
+        "name": "nominal pumps",
+        "mean_um": -13,
+        "standard_deviation_um": 10.95,
+        "sample_size": 16
+      }
+    },
+    {
+      "name": "Proposed gasket + reduced tolerance pumps",
+      "gasket": {
+        "name": "Proposed",
+        "mean_um": 258,
+        "standard_deviation_um": 3,
+        "sample_size": 16
+      },
+      "pump": {
+        "name": "reduced tolerance",
+        "mean_um": -89,
+        "standard_deviation_um": 2.516,
+        "sample_size": 16
+      }
+    },
+    {
+      "name": "Nominal gasket + nominal pumps",
+      "gasket": {
+        "name": "nominal",
+        "mean_um": 314,
+        "standard_deviation_um": 24,
+        "sample_size": 16
+      },
+      "pump": {
+        "name": "nominal pumps",
+        "mean_um": -13,
+        "standard_deviation_um": 10.95,
+        "sample_size": 16
+      }
+    },
+    {
+      "name": "Nominal gasket + reduced tolerance pumps",
+      "gasket": {
+        "name": "nominal",
+        "mean_um": 314,
+        "standard_deviation_um": 24,
+        "sample_size": 16
+      },
+      "pump": {
+        "name": "reduced tolerance",
+        "mean_um": -89,
+        "standard_deviation_um": 2.516,
+        "sample_size": 16
+      }
+    }
+  ],
+  "limit_sets": [
+    {
+      "name": "Current clearance limits",
+      "lsl_um": 83,
+      "usl_um": 310
+    },
+    {
+      "name": "Proposed clearance limits",
+      "lsl_um": 48,
+      "usl_um": 201
+    }
+  ]
+}

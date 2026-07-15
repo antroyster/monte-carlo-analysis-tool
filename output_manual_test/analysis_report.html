@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Monte Carlo Rotor-to-Cover Clearance Analysis</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+h1, h2, h3 { color: #333; }
+table { border-collapse: collapse; margin: 15px 0; background-color: white; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background-color: #4C78A8; color: white; }
+tr:nth-child(even) { background-color: #f9f9f9; }
+.pass { background-color: #90EE90; }
+.fail { background-color: #FFB6C6; }
+.section { background-color: white; padding: 15px; margin: 15px 0; border-radius: 5px; }
+.metric { font-weight: bold; }
+.plot-container { text-align: center; margin: 20px 0; }
+img { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<h1>Monte Carlo Rotor-to-Cover Clearance Analysis</h1>
+<p><strong>Analysis Date:</strong> 2026-07-15 09:23:31</p>
+<p><strong>Monte Carlo Iterations:</strong> 5,000</p>
+<p><strong>Random Seed:</strong> 42</p>
+<p><strong>Analysis Method:</strong> METHOD_B</p>
+<p><strong>Distribution Mode:</strong> Normal</p>
+<div class='section'>
+<h2>Results against Current clearance limits: 83.000000–310.000000</h2>
+<table>
+<tr>
+<th>Configuration</th>
+<th>Gasket N</th>
+<th>Pump N</th>
+<th>Mean (µm)</th>
+<th>SD (µm)</th>
+<th>3σ Range (µm)</th>
+<th>% Within Limits</th>
+<th>Cpk</th>
+<th>Result</th>
+</tr>
+<tr class='pass'>
+<td>Proposed gasket + nominal pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>244.77</td>
+<td>11.3473</td>
+<td>210.73–278.82</td>
+<td>100.00%</td>
+<td>1.92</td>
+<td><span class='metric'>PASS</span></td>
+</tr>
+<tr class='pass'>
+<td>Proposed gasket + reduced tolerance pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>168.98</td>
+<td>3.8825</td>
+<td>157.33–180.62</td>
+<td>100.00%</td>
+<td>7.38</td>
+<td><span class='metric'>PASS</span></td>
+</tr>
+<tr class='fail'>
+<td>Nominal gasket + nominal pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>301.34</td>
+<td>26.5349</td>
+<td>221.73–380.94</td>
+<td>63.62%</td>
+<td>0.11</td>
+<td><span class='metric'>FAIL</span></td>
+</tr>
+<tr class='pass'>
+<td>Nominal gasket + reduced tolerance pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>225.17</td>
+<td>24.3739</td>
+<td>152.05–298.30</td>
+<td>99.96%</td>
+<td>1.16</td>
+<td><span class='metric'>PASS</span></td>
+</tr>
+</table>
+<h3>Current clearance limits — Summary</h3>
+<p>Passing configurations: 3 of 4</p>
+<h4>Passing Configurations</h4>
+<ul>
+<li><strong>Proposed gasket + nominal pumps (all)</strong>: Margin to LSL=127.7323, Margin to USL=31.1837, Cpk=1.92</li>
+<li><strong>Proposed gasket + reduced tolerance pumps (all)</strong>: Margin to LSL=74.3285, Margin to USL=129.3763, Cpk=7.38</li>
+<li><strong>Nominal gasket + reduced tolerance pumps (all)</strong>: Margin to LSL=69.0524, Margin to USL=11.7042, Cpk=1.16</li>
+</ul>
+<h4>Failing Configurations</h4>
+<ul>
+<li><strong>Nominal gasket + nominal pumps (all)</strong>: 3σ range [221.7329–380.9424] exceeds [83.0000–310.0000]</li>
+</ul>
+</div>
+<div class='section'>
+<h2>Results against Proposed clearance limits: 48.000000–201.000000</h2>
+<table>
+<tr>
+<th>Configuration</th>
+<th>Gasket N</th>
+<th>Pump N</th>
+<th>Mean (µm)</th>
+<th>SD (µm)</th>
+<th>3σ Range (µm)</th>
+<th>% Within Limits</th>
+<th>Cpk</th>
+<th>Result</th>
+</tr>
+<tr class='fail'>
+<td>Proposed gasket + nominal pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>244.77</td>
+<td>11.3473</td>
+<td>210.73–278.82</td>
+<td>0.00%</td>
+<td>-1.29</td>
+<td><span class='metric'>FAIL</span></td>
+</tr>
+<tr class='pass'>
+<td>Proposed gasket + reduced tolerance pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>168.98</td>
+<td>3.8825</td>
+<td>157.33–180.62</td>
+<td>100.00%</td>
+<td>2.75</td>
+<td><span class='metric'>PASS</span></td>
+</tr>
+<tr class='fail'>
+<td>Nominal gasket + nominal pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>301.34</td>
+<td>26.5349</td>
+<td>221.73–380.94</td>
+<td>0.00%</td>
+<td>-1.26</td>
+<td><span class='metric'>FAIL</span></td>
+</tr>
+<tr class='fail'>
+<td>Nominal gasket + reduced tolerance pumps (all)</td>
+<td>16</td>
+<td>16</td>
+<td>225.17</td>
+<td>24.3739</td>
+<td>152.05–298.30</td>
+<td>15.96%</td>
+<td>-0.33</td>
+<td><span class='metric'>FAIL</span></td>
+</tr>
+</table>
+<h3>Proposed clearance limits — Summary</h3>
+<p>Passing configurations: 1 of 4</p>
+<h4>Passing Configurations</h4>
+<ul>
+<li><strong>Proposed gasket + reduced tolerance pumps (all)</strong>: Margin to LSL=109.3285, Margin to USL=20.3763, Cpk=2.75</li>
+</ul>
+<h4>Failing Configurations</h4>
+<ul>
+<li><strong>Proposed gasket + nominal pumps (all)</strong>: 3σ range [210.7323–278.8163] exceeds [48.0000–201.0000]</li>
+<li><strong>Nominal gasket + nominal pumps (all)</strong>: 3σ range [221.7329–380.9424] exceeds [48.0000–201.0000]</li>
+<li><strong>Nominal gasket + reduced tolerance pumps (all)</strong>: 3σ range [152.0524–298.2958] exceeds [48.0000–201.0000]</li>
+</ul>
+</div>
+<div class='section'>
+<h2>Plots</h2>
+<div class='plot-container'>
+<img src='Proposed_gasket_+_nominal_pumps_all.png' alt='Proposed gasket + nominal pumps (all)' />
+</div>
+<div class='plot-container'>
+<img src='Proposed_gasket_+_reduced_tolerance_pumps_all.png' alt='Proposed gasket + reduced tolerance pumps (all)' />
+</div>
+<div class='plot-container'>
+<img src='Nominal_gasket_+_nominal_pumps_all.png' alt='Nominal gasket + nominal pumps (all)' />
+</div>
+<div class='plot-container'>
+<img src='Nominal_gasket_+_reduced_tolerance_pumps_all.png' alt='Nominal gasket + reduced tolerance pumps (all)' />
+</div>
+</div>
+<div class='section'>
+<h2>Overlap plots by specification scenario</h2>
+<div class='plot-container'>
+<h3>Current clearance limits</h3>
+<img src='overlap_current_clearance_limits.png' alt='Current clearance limits overlap plot' />
+</div>
+<div class='plot-container'>
+<h3>Proposed clearance limits</h3>
+<img src='overlap_proposed_clearance_limits.png' alt='Proposed clearance limits overlap plot' />
+</div>
+</div>
+</body>
+</html>
